@@ -1,0 +1,220 @@
+[
+  {
+    "id": "m1",
+    "number": "01",
+    "title": "Python Foundations",
+    "description": "Build a strong Python foundation before moving into data analysis tools and libraries.",
+    "topics": [
+      "Python Review",
+      "Functions",
+      "Lists & Dictionaries",
+      "File Handling"
+    ],
+    "resources": [
+      {
+        "type": "slide",
+        "label": "Slides",
+        "url": "./slide?id=m1"
+      },
+      {
+        "type": "exercise",
+        "label": "Exercises",
+        "url": "./exercise?e=m1"
+      },
+      {
+        "type": "quiz",
+        "label": "Quiz",
+        "url": "./quiz?q=m1"
+      },
+      {
+        "type": "reference",
+        "label": "Reference",
+        "url": "./reference?r=m1"
+      }
+    ]
+  },
+  {
+    "id": "m2",
+    "number": "02",
+    "title": "Python for Data Analysis",
+    "description": "Learn Python tools and programming techniques commonly used in data analysis workflows.",
+    "topics": [
+      "Jupyter Notebook",
+      "Virtual Environment (venv)",
+      "List Comprehension",
+      "Lambda Functions",
+      "map()",
+      "filter()",
+      "zip()"
+    ],
+    "resources": [
+      {
+        "type": "slide",
+        "label": "Slides",
+        "url": "./slide?id=m2"
+      },
+      {
+        "type": "exercise",
+        "label": "Exercises",
+        "url": "./exercise?e=m2"
+      },
+      {
+        "type": "quiz",
+        "label": "Quiz",
+        "url": "./quiz?q=m2"
+      },
+      {
+        "type": "reference",
+        "label": "Reference",
+        "url": "./reference?r=m2"
+      }
+    ]
+  },
+  {
+    "id": "m3",
+    "number": "03",
+    "title": "NumPy",
+    "description": "Learn numerical computing with NumPy arrays and perform efficient mathematical operations on data.",
+    "topics": [
+      "Arrays",
+      "Indexing",
+      "Slicing",
+      "Reshaping",
+      "Broadcasting",
+      "Mathematical Operations"
+    ],
+    "resources": [
+      {
+        "type": "slide",
+        "label": "Slides",
+        "url": "./slide?id=m3"
+      },
+      {
+        "type": "exercise",
+        "label": "Exercises",
+        "url": "./exercise?e=m3"
+      },
+      {
+        "type": "quiz",
+        "label": "Quiz",
+        "url": "./quiz?q=m3"
+      },
+      {
+        "type": "reference",
+        "label": "Reference",
+        "url": "./reference?r=m3"
+      }
+    ]
+  },
+  {
+    "id": "m4",
+    "number": "04",
+    "title": "Pandas",
+    "description": "Learn how to manipulate, clean, and analyze real-world datasets using Pandas.",
+    "topics": [
+      "Series",
+      "DataFrame",
+      "Read CSV / Excel",
+      "Filtering",
+      "Sorting",
+      "GroupBy",
+      "Merge",
+      "Missing Values",
+      "DateTime Introduction"
+    ],
+    "resources": [
+      {
+        "type": "slide",
+        "label": "Slides",
+        "url": "./slide?id=m4"
+      },
+      {
+        "type": "exercise",
+        "label": "Exercises",
+        "url": "./exercise?e=m4"
+      },
+      {
+        "type": "quiz",
+        "label": "Quiz",
+        "url": "./quiz?q=m4"
+      },
+      {
+        "type": "reference",
+        "label": "Reference",
+        "url": "./reference?r=m4"
+      }
+    ]
+  },
+  {
+    "id": "m5",
+    "number": "05",
+    "title": "Matplotlib",
+    "description": "Visualize data effectively using different chart types and improve data storytelling.",
+    "topics": [
+      "Line Chart",
+      "Bar Chart",
+      "Scatter Plot",
+      "Histogram",
+      "Titles & Labels",
+      "Legends",
+      "Grid"
+    ],
+    "resources": [
+      {
+        "type": "slide",
+        "label": "Slides",
+        "url": "./slide?id=m5"
+      },
+      {
+        "type": "exercise",
+        "label": "Exercises",
+        "url": "./exercise?e=m5"
+      },
+      {
+        "type": "quiz",
+        "label": "Quiz",
+        "url": "./quiz?q=m5"
+      },
+      {
+        "type": "reference",
+        "label": "Reference",
+        "url": "./reference?r=m5"
+      }
+    ]
+  },
+  {
+    "id": "m6",
+    "number": "06",
+    "title": "Mini Project",
+    "description": "Apply Python data analysis skills to solve a real-world data problem from start to finish.",
+    "topics": [
+      "Load Dataset",
+      "Clean Data",
+      "Analyze Data",
+      "Visualize Results",
+      "Present Findings"
+    ],
+    "resources": [
+      {
+        "type": "slide",
+        "label": "Project Guide",
+        "url": "./slide?id=m6"
+      },
+      {
+        "type": "exercise",
+        "label": "Exercises",
+        "url": "./exercise?e=m6"
+      },
+      {
+        "type": "quiz",
+        "label": "Quiz",
+        "url": "./quiz?q=m6"
+      },
+      {
+        "type": "reference",
+        "label": "Reference",
+        "url": "./reference?r=m6"
+      }
+    ]
+  }
+]
