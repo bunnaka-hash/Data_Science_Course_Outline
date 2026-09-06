@@ -96,6 +96,7 @@
       "title": "Strings you will actually use",
       "lead": "Most real data arrives as messy text. These few string tools clean up the majority of it.",
       "bullets": [
+        
         "f-strings for formatting: f\"{name} scored {score:.1f}\"",
         ".strip()  remove leading/trailing whitespace",
         ".lower() / .upper()  normalise before comparing",
@@ -105,11 +106,24 @@
       "code": {
         "lang": "python",
         "body": [
-          "raw = \"  Phnom Penh , Cambodia \\n\"",
-          "city, country = [p.strip() for p in raw.strip().split(\",\")]",
+          
+          "raw = \"  Phnom Penh , Cambodia  \"",
           "",
-          "print(f\"{city} is in {country}\")",
+
+          "parts = raw.strip().split(\",\") # Removes spaces and splits into a list",
+          "# [\"Phnom Penh \", \" Cambodia\"]",
+
+          "city = parts[0].strip()  # \"Phnom Penh\"", 
+          "", 
+          "country = parts[1].strip().upper()  # \"CAMBODIA\"", 
+          "",
+
+          "country = country.replace(\"CAMBODIA\", \"Cambodia\") ",
+          "",
+          "print(f\"{city} is in {country}\") #f-string → Format text with variables" ,
+
           "# Phnom Penh is in Cambodia"
+          
         ]
       }
     },
